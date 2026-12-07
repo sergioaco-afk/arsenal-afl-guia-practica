@@ -18,3 +18,20 @@ Las evidencias documentan:
 Se comprobó la versión instalada de AFL++ mediante el comando `afl-fuzz --version`, obteniendo como resultado la versión 5.03c.
 
 ![Comprobación de la versión AFL++](M6%282%29.png)
+
+
+## 2. Comprobación de los compiladores
+
+Se comprobó la disponibilidad de los compiladores de AFL++ mediante los comandos `which afl-clang-fast` y `which afl-clang-fast++`. Ambos devolvieron sus respectivas rutas de instalación.
+
+![Comprobación de los compiladores AFL++](M6%282%29.png)
+
+
+
+
+
+
+
+
+
+
